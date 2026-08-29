@@ -1,0 +1,8 @@
+venv/
+data/raw/
+__pycache__/
+*.pyc
+.env
+projeto_ecommerce/target/
+projeto_ecommerce/dbt_packages/
+projeto_ecommerce/logs/
