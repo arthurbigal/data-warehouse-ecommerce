@@ -6,3 +6,4 @@ __pycache__/
 projeto_ecommerce/target/
 projeto_ecommerce/dbt_packages/
 projeto_ecommerce/logs/
+logs/
